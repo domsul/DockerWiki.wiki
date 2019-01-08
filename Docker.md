@@ -109,7 +109,7 @@ gdzie *NAME* to nazwa obrazu, który chcemy uruchomić. Na początku uruchomimy 
 ```shell
 $ sudo docker run hello-world
 ```
-![docker](/uploads/376fac51561b2fdfd0a638f6fbe1108e/docker.png)
+![docker](https://github.com/domsul/DockerWiki/blob/master/docker.png)
 
 Jak widać, pierwsze uruchomienie mamy za sobą!
 
