@@ -4,9 +4,10 @@ Ich działanie nie jest zależne ani od sprzętu, ani od oprogramowania, na któ
 Kontenery pozwalają uruchomić wiele systemów gości w obrębie jednego systemu gospodarza, zarządzać ich zasobami i odizolować od systemu operacyjnego.
 
 # Czym jest Docker
-Docker umożliwia uruchamianie procesów w tychże kontenerach, które dostarczają procesowi wszystkie zależności, czyniąc z niego autonomiczną jednostkę, która wykonuje ściśle określone funkcje. Wprowadzony został nowy format kontenerów (runC), który implementuje standard Open Container Format (więcej informacji: https://blog.docker.com/2015/06/runc/, https://runc.io/).
 
-Dzięki Dockerowi oprócz podziału zasobów na kontenery i możliwości zarządzania nimi, dostarcza narzędzi, dzięki którym można zautomatyzować procesy wdrażania skonteneryzowanego oprogramowania. Dockery poza kontenerami wykorzystują inne istniejące rozwiązania stosowane w systemach operacyjnych Linux, takie jak: 
+Docker umożliwia uruchamianie procesów w tychże kontenerach, które dostarczają procesowi wszystkie zależności, czyniąc z niego autonomiczną jednostkę, która wykonuje ściśle określone funkcje. Wprowadzony został nowy format kontenerów (runC), który implementuje standard Open Container Format (więcej informacji: [[1](https://blog.docker.com/2015/06/runc/)] [[2](https://runc.io/)]).
+
+Dzięki Dockerowi oprócz podziału zasobów na kontenery i możliwości zarządzania nimi, dostarcza narzędzia, dzięki którym można zautomatyzować procesy wdrażania skonteneryzowanego oprogramowania. Dockery poza kontenerami wykorzystują inne istniejące rozwiązania stosowane w systemach operacyjnych Linux, takie jak:
 - grupy kontrolne i przestrzenie nazw - pozwalają zarządzać dostępem do zasobów systemowych, takich jak procesor, pamięć, sieć przez poszczególne procesy.
 - ujednolicony system plików - umożliwia zarządzanie plikami i katalogami z różnych systemów plików tak jakby stanowiły jeden system. Jest on zbudowany warstwowo.
 
