@@ -79,7 +79,7 @@ po czym zainstalować Dockera:
 ```shell
 $ sudo apt-get install docker-ce=<VERSION>
 ```
-gdzie <VERSION> to wersja Dockera, którą chcemy zainstalować. Aby sprawdzić dostępne wersje, należy wykorzystać polecenie:
+gdzie < VERSION > to wersja Dockera, którą chcemy zainstalować. Aby sprawdzić dostępne wersje, należy wykorzystać polecenie:
 ```shell
 $ apt-cache madison docker-ce
 ```
@@ -104,7 +104,7 @@ Uruchomienie odpowiedniego obrazu wymaga podania komendy:
 ```shell
 $ sudo docker run <NAME>
 ```
-gdzie *NAME* to nazwa obrazu, który chcemy uruchomić. Na początku uruchomimy obraz *hello-world*:
+gdzie < NAME > to nazwa obrazu, który chcemy uruchomić. Na początku uruchomimy obraz *hello-world*:
 
 ```shell
 $ sudo docker run hello-world
