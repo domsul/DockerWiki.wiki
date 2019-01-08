@@ -21,7 +21,7 @@ Podstawowymi komponentami Dockera są:
 
 Architektura Dockera obrazowo została przedstawiona na poniższym rysunku. 
 
-![Architektura Dockera](/uploads/3880d5674f9c20b530ceafc6b149fc51/3-300x212_2x.png)
+![Architektura Dockera](https://sii.pl/blog/wp-content/uploads/2015/12/3.png)
 
 *Źródło: http://blogersii.pl*
 
